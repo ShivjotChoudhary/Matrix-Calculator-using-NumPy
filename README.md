@@ -60,9 +60,8 @@ if choice == 1:
 
 elif choice == 2:
     result = A @ B
-    print("\n[green]A × B =[/green]\n", result)
-# why @? yeh row x column kr deta hai and * = element by element krta hai
-
+    print("\n[green]A × B =[/green]\n", result)   #why @? yeh row x column kr deta hai and * = element by element krta hai
+    
 elif choice == 3:
     print("\n[green]Transpose of A =[/green]\n", A.T)
 
